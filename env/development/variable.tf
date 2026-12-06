@@ -8,3 +8,8 @@ variable "amis" {}
 variable "aws_region" {}
 variable "instance_type" {}
 variable "ingress" {}
+#variable "github_org" {
+#  description = "GitHub username or organization"
+#  type        = string
+#  default     = ""   # ← change this
+#}
